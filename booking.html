@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Домик у озера | Бронь</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-left">
+      <img src="img\logo.png" alt="Логотип" class="logo-img" width="78" height="70">
+      <span class="brand-name">«Домик у озера»</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Главная</a>
+      <a href="about.html">О домике</a>
+      <a href="virtual.html">3D-тур</a>
+      <a href="reviews.html">Отзывы</a>
+      <a href="booking.html" class="active">Бронь</a>
+    </nav>
+    <a href="booking.html" class="btn-book">Забронировать</a>
+  </header>
+
+  <section class="booking">
+    <h2 class="booking-title">Забронируйте домик прямо сейчас</h2>
+    <p class="booking-subtitle">Выберите удобные даты и оставьте заявку. Мы свяжемся с вами в течение часа, чтобы подтвердить бронь и ответить на вопросы.</p>
+    <div class="booking-form-wrapper">
+      <form class="booking-form">
+        <input type="text" class="form-input" placeholder="Имя:">
+        <input type="tel" class="form-input" placeholder="Телефон:">
+        <input type="text" class="form-input date-input" placeholder="Дата заезда:" onfocus="(this.type='date')" onblur="if(!this.value)this.type='text'">
+        <input type="text" class="form-input date-input" placeholder="Дата выезда:" onfocus="(this.type='date')" onblur="if(!this.value)this.type='text'">
+        <button type="submit" class="form-submit">Отправить заявку</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="contacts">
+    <h2 class="contacts-title">Как нас найти</h2>
+    <div class="contacts-content">
+      <div class="contacts-info">
+        <p>Адрес: Вологодский муниципальный округ, деревня Пески, дом 54А.<br><br>
+        Телефон: +7 (999) 123-45-67<br><br>
+        Email: info@domik-u-ozera.ru<br><br>
+        Соцсети: VK | Telegram | Rutube</p>
+      </div>
+      <div class="contacts-map">
+        <img src="img\Rectangle 18.png" alt="Карта проезда" class="map-img">
+      </div>
+    </div>
+  </section>
+
+   <footer class="footer">
+    <div class="footer-top">
+      <span class="footer-brand">«Домик у озера»</span>
+      <nav class="footer-nav">
+        <a href="index.html">Главная</a>
+        <a href="about.html">О домике</a>
+        <a href="virtual.html">3D-тур</a>
+        <a href="reviews.html">Отзывы</a>
+        <a href="booking.html">Бронь</a>
+      </nav>
+      <div class="footer-contacts"><p>Тел: +7 (999) 123-45-67<br>Email: info@domik-u-ozera.ru</p></div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-socials">
+        <a href="#" class="social-icon"><img src="img\Ellipse 4 (1).png" alt="VK"></a>
+        <a href="#" class="social-icon"><img src="img\Ellipse 9 (1).png" alt="Telegram"></a>
+        <a href="#" class="social-icon"><img src="img\Ellipse 12.png" alt="Rutube"></a>
+      </div>
+      <p class="footer-copyright">© 2026 Домик у Озера. Все права защищены</p>
+    </div>
+  </footer>
+</body>
+</html>
